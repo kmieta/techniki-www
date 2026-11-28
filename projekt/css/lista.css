@@ -21,17 +21,33 @@
   border: 1px solid #d17c7c;
   padding: 8px;
 }
+.description h2 {
+  text-align: center;
+}
 
 .table th {
   background-color: var(--black);
   color: var(--yellow);
 }
 
+#wykres canvas {
+  
+
+  display: block;
+}
+
 @media (min-width: 48rem){
     .bunny-winner {
         align-self: center;
     }
-}
+
+    aside h2,
+    #wykres h2 {
+      margin-bottom: 1px;
+      text-align: center;
+    }
+    }
+    
 
 @media (prefers-color-scheme: light ){
 .table {
