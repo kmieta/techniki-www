@@ -4,5 +4,9 @@
     {"nazwa":"Lily","wiek":"3","rasa":"Holland Lop","like":"10005","waga":"1.7"},
     {"nazwa":"Floof","wiek":"5","rasa":"Mini lop","like":"11594","waga":"2.5"},
     {"nazwa":"Daisy","wiek":"6","rasa":"English Angora","like":"9078", "waga":"3"},
-    {"nazwa":"Ferdinand","wiek":"7","rasa":"Rhinelander","like":"7000","waga":"4.2"}
+    {"nazwa":"Ferdinand","wiek":"7","rasa":"Rhinelander","like":"7000","waga":"4.2"},
+    {"nazwa":"Popo","wiek":"2","rasa":"Flemish giant","like":"6721","waga":"9.1"},
+    {"nazwa":"Floppy","wiek":"8","rasa":"Checkered giant","like":"5231","waga":"7"},
+    {"nazwa":"Cinnabun","wiek":"1","rasa":"Cinnamon Rabbit","like":"4444", "waga":"4.4"},
+    {"nazwa":"Nibbler","wiek":"4","rasa":"Giant Papillon ","like":"3779","waga":"6.3"}
 ]

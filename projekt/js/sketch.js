@@ -2,6 +2,10 @@ function szkic(p) {
   let dane = [];
   let kontener;
 
+    function chartWidth() {
+    return document.querySelector('.title').clientWidth - 20;
+  }
+
   units = {
     like: { key: 'like', unit: 'likes', label: 'Popularność'},
     wiek: { key: 'wiek', unit: 'lat', label: 'Wiek'},
@@ -15,6 +19,8 @@ function szkic(p) {
 
   let activeCompare = units.like;
 
+
+
   p.cycleCompared = function () {
     keys = Object.keys(units);
     currentIndex = keys.indexOf(activeCompare.key);
@@ -26,7 +32,7 @@ function szkic(p) {
   p.setup = async function () {
     data = await p.loadJSON('../bunnies.json');
     kontener = document.getElementById('wykres');
-    p.createCanvas(420, 450);
+    p.createCanvas(chartWidth(), 450);
 
     dane = data.map(item => ({
       like : Number(item.like),
@@ -41,7 +47,7 @@ function szkic(p) {
   };
 
   p.windowResized = function () {
-    p.resizeCanvas(kontener.clientWidth - 25, p.constrain((kontener.clientWidth - 25) * 0.45, 300, 650));
+    p.resizeCanvas(chartWidth(), p.constrain(chartWidth() * 0.45, 300, 650));
     font_size = p.constrain(p.width * 0.015, 8, 20);
   };
 
@@ -49,13 +55,14 @@ function szkic(p) {
     p.background('#d17c7c');
     let hoverItem = null;
     let szer = p.width / dane.length;
-    
+    let gap = p.constrain(szer * 0.2, 4, 20); 
+
     for (let i = 0; i < dane.length; i++){
 
       let h = p.map(dane[i][activeCompare.key], 0, p.max(dane.map(el => el[activeCompare.key])), 0, p.height - 40);
-      let x = i * szer + 10;
+      let x = i * szer + gap / 2;
       let y = p.height - h;
-      let hover = p.mouseX >= x && p.mouseX <= x + szer - 10 && p.mouseY >= y && p.mouseY <= p.height;
+      let hover = p.mouseX >= x && p.mouseX <= x + szer - gap && p.mouseY >= y && p.mouseY <= p.height;
       
 
       if (!hover){
@@ -71,13 +78,13 @@ function szkic(p) {
 
       }
 
-    p.strokeWeight(3);
-    p.rect(x, y, szer - 20, h);
-    p.noStroke();
+      p.strokeWeight(3);
+      p.rect(x, y, szer - gap, h);
+      p.noStroke();
 
-    p.textSize(12);
-    p.textStyle(p.BOLD);
-    p.text(dane[i].nazwa, x , y - 8); 
+      p.textSize(12);
+      p.textStyle(p.BOLD);
+      p.text(dane[i].nazwa, x , y - 8); 
       
   }
 

@@ -4,14 +4,14 @@
 
 .style {
   width: 100%;
-  overflow-x: auto;
   font-family: sans-serif;
 }
 
 .table {
   width: 100%;
   border-collapse: collapse;
-  text-align: left;
+  text-align: center;
+
   background-color: var(--white);
   color: var(--purple);
 }
@@ -20,6 +20,7 @@
 .table td {
   border: 1px solid #d17c7c;
   padding: 8px;
+  
 }
 .description h2 {
   text-align: center;
@@ -49,17 +50,22 @@
     font-weight: bold;
   }
 
-@media (min-width: 48rem){
-    .bunny-winner {
-        align-self: center;
-    }
+  .bunny-winner {
+    align-self: center;
+    grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+    grid-template-areas: "zdjecie opis";
+  }
 
-    aside h2,
+  aside h2,
     #wykres h2 {
       text-align: center;
     }
-    }
-    
+
+  .description {
+    border-left: 2px solid var(--white);
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
 
 @media (prefers-color-scheme: light ){
 .table {
@@ -79,49 +85,13 @@
 
 }
 
-@media (max-width: 47rem){
-.strona-szczegol,
-  .bunny-winner {
-    width: 100%;
-    padding-left: 0;
-    padding-right: 0;
-    margin-left: 0;
-    margin-right: 0;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-  }
-.title,
-  aside,
-  #wykres {
-    width: 95%;
-    max-width: 100%;
-    box-sizing: border-box;
-    margin-left: 0;
-    margin-right: 0;
-  }
 
-  aside h2,
-  .title h2 {
-    text-align: center;
-    margin-bottom: 12px;
- 
-  }
-
-  #wykres canvas {
-    width: 100% !important;
-    height: auto !important;
-    display: block;
-  }
-
-}
-
-@media (max-width: 64rem) {
+@media (max-width: 82rem) {
   .bunny-winner {
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 20px;
+
   }
 
   .title,
