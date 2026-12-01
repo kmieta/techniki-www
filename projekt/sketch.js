@@ -24,7 +24,7 @@ function szkic(p) {
   };
 
   p.setup = async function () {
-    data = await p.loadJSON('bunnies.json');
+    data = await p.loadJSON('../bunnies.json');
     kontener = document.getElementById('wykres');
     p.createCanvas(420, 450);
 
