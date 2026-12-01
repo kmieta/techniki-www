@@ -1,4 +1,4 @@
-##function switchMetric()
+## function switchMetric()
 
 W projekcie użyto AI do stworzenia funkcji switchMetric() służącą do stworzenia przycisku rotującego w kółko pomiędzy wartościami. 
 
@@ -22,7 +22,7 @@ function switchMetric() {
   };
 ```
 
-##function chartWidth()
+## function chartWidth()
 
 Poprzednio wykres miał stały rozmiar co powodowało problemy w przeskalowaniu pomiędzy rozdzielczościami. Do rozwiązania problemu użyto AI który stworzył helper funkcję chartWidth
  ```
