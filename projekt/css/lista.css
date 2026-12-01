@@ -75,22 +75,22 @@
 }
 
 .table th {
-
   color: var(--white);
 }
+
 #UnitButton {
   background-color: var(--black);
   color: var(--white);
   border-color: var(--yellow);
   margin-bottom: 0.5rem;
 }
+
 .table th,
 .table td {
   border: 1px solid #5b768d;
 }
 
 }
-
 
 @media (max-width: 82rem) {
   .bunny-winner {
@@ -131,5 +131,4 @@
     border-left: 4px solid var(--black);
     border-right: 4px solid var(--black);
   }
-
 }
