@@ -2,15 +2,15 @@ W projekcie użyto AI do stworzenia funkcji switchMetric() służącą do stworz
 
 
 
-'<button id="UnitButton" onclick="switchMetric()">Sortuj: Likes</button>'
+`<button id="UnitButton" onclick="switchMetric()">Sortuj: Likes</button>`
 
-'''
+```
 function switchMetric() {
   current = wykresy.cycleCompared();
   document.getElementById('UnitButton').textContent = `Sortuj: ${current.label}`;
 }
-'''
-'''
+```
+```
   p.cycleCompared = function () {
     keys = Object.keys(units);
     currentIndex = keys.indexOf(activeCompare.key);
@@ -18,4 +18,4 @@ function switchMetric() {
     p.setCompared(nextKey);
     return activeCompare;
   };
-'''
+```
