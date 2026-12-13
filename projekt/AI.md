@@ -3,8 +3,9 @@
 W projekcie użyto AI do stworzenia funkcji switchMetric() służącą do stworzenia przycisku rotującego w kółko pomiędzy wartościami. 
 
 
-
-`<button id="UnitButton" onclick="switchMetric()">Sortuj: Likes</button>`
+```
+<button id="UnitButton" onclick="switchMetric()">Sortuj: Likes</button>
+```
 
 ```
 function switchMetric() {
