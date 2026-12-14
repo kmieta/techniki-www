@@ -30,7 +30,7 @@ function szkic(p) {
   };
 
   p.setup = async function () {
-    data = await p.loadJSON('../bunnies.json');
+    data = await p.loadJSON('../json/bunnies.json');
     kontener = document.getElementById('wykres');
     p.createCanvas(chartWidth(), 450);
 
