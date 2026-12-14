@@ -33,10 +33,6 @@ function render() {
         li.append(strong, ' ' ,span);
         lista.append(li);
         
-        
-
-        
-        
     }
     
     licznik.textContent = `Elementow: ${nowaLista.length}`;
