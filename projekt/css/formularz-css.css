@@ -1,3 +1,5 @@
+@import 'strona-glowna-css.css';
+
 :root{
     --white:  #f6c6a8;
     --yellow: #d17c7c;
@@ -39,18 +41,19 @@ body{
     color: var(--white );
     margin-bottom: 15px;
     padding: 0rem;
-
+    margin: 0;
     text-align: center;
 }
 
-.naglowek h1 {
-    margin-bottom: -0.5rem;
+ .naglowek h1 {
+    font-size: 1.6rem;
+    margin: 0;
 }
 
-.naglowek h2 {
-    font-size: 1.2rem;
+ .naglowek h2 {
+    font-size: 1rem;
+    margin: 0;
 }
-
 
 .formularz{
         
@@ -211,4 +214,26 @@ button[type="submit"]{
     --white: #46425e;
  
 }
+}
+
+main {
+    grid-column: 1 / -1;
+}
+
+.strona:has(.formularz) .menu {
+    width: 90%;
+}
+
+.strona-szczegol .menu {
+    width: 90%;
+}
+
+@media (min-width: 48rem) {
+    .strona:has(.formularz) .menu {
+        width: 55%;
+    }
+
+    .strona-szczegol .menu {
+        width: calc(100% - 2rem);
+    }
 }

@@ -2,6 +2,8 @@
 @import "strona-glowna-css.css";
 @import "szczegol-css.css";
 
+
+
 .style {
   width: 100%;
   font-family: sans-serif;
@@ -130,5 +132,16 @@
     .description {
     border-left: 4px solid var(--black);
     border-right: 4px solid var(--black);
+  }
+}
+
+@media (min-width: 48rem) {
+  .strona-szczegol {
+    grid-template-rows: auto auto 1fr auto;
+    grid-template-areas:
+      "naglowek"
+      "menu"
+      "tresc"
+      "stopka";
   }
 }
