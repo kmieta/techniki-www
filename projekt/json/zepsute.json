@@ -1,0 +1,12 @@
+[
+    {"nazwa":"Benny","wiek":"4","rasa":"Holland Lop","waga":"1.5","zdjecie":"../bunnies-pictures/bunny1.jpg"},
+    {"nazwa":"Richard","wiek":"5","rasa":"Harlequin","waga":"3.6","zdjecie":"../bunnies-pictures/bunny2.jpg"},
+    {"nazwa":"Lily","wiek":"3","rasa":"Holland Lop","waga":"1.7","zdjecie":"../bunnies-pictures/bunny3.jpg"},
+    {"nazwa":"Floof","wiek":"5","rasa":"Mini lop","waga":"2.5","zdjecie":"../bunnies-pictures/bunny4.jpg"},
+    {"nazwa":"Daisy","wiek":"6","rasa":"English Angora","waga":"3","zdjecie":"../bunnies-pictures/bunny5.jpg"},
+    {"nazwa":"Ferdinand","wiek":"7","rasa":"Rhinelander","waga":"4.2","zdjecie":"../bunnies-pictures/bunny6.jpg"},
+    {"nazwa":"Popo","wiek":"2","rasa":"Flemish giant","waga":"9.1","zdjecie":"../bunnies-pictures/bunny7.jpg"},
+    {"nazwa":"Floppy","wiek":"8","rasa":"Checkered giant","waga":"7","zdjecie":"../bunnies-pictures/bunny8.jpg"},
+    {"nazwa":"Cinnabun","wiek":"1","rasa":"Cinnamon Rabbit", "waga":"4.4","zdjecie":"../bunnies-pictures/bunny9.jpg"},
+    {"nazwa":"Nibbler","wiek":"4","rasa":"Giant Papillon ","waga":"6.3","zdjecie":"../bunnies-pictures/bunny10.jpg"},
+]

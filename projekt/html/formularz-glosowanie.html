@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet"  href="../css/formularz-glosowanie.css">
-    <script type="module" src="../js/js-m3/app.js"></script>
+    <script type="module" src="../js/js-m3/main.js"></script>
     <title>Formularz - głosowanie</title>
     
 </head>
@@ -28,10 +28,20 @@
     </div>
         </form>
 
-    <button type="submit" form="formularz">Wyślij głos</button>
+    <button id="wyslij" type="submit" form="formularz">Wyślij głos</button>
     <p id="wynik"></p>
     </main>
 </div>
+<p id="komunikat" aria-live="polite"></p>
+<label id="label">Źródło danych
+    <select id="zrodlo">
+        <option value="../json/bunnies-vote.json">bunnies-vote.json</option>
+        <option value="../json/brak.json">brak.json</option>
+        <option value="../json/zepsute.json">zepsute.json</option>
+    </select>
+</label>
+
+<button id="ponow" type="button" hidden>Spróbuj ponownie</button>
 <footer id="stopka" class="stopka">Formularz • Maciej K • 2026/27</footer>
 </body>
 </html>
