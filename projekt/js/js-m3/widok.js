@@ -26,14 +26,14 @@ export default function render() {
 
   if (stan.status != 'gotowe') {
     wyslij.disabled = true;
-    odwroc.disabled = true;
+    odwroc.hidden = true;
     lista.replaceChildren();
     licznik.textContent = '';
     return;
   }
 
   wyslij.disabled = false;
-  odwroc.disabled = false;
+  odwroc.hidden = false;
 
   const widok = [...stan.bunny].sort((a, b) => a.nazwa.localeCompare(b.nazwa, 'pl'));
 
