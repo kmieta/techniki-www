@@ -1,0 +1,1 @@
+export const stan = { bunny: [], odwrocone: false }
