@@ -24,8 +24,6 @@ export default function render() {
     ponow.hidden = true;
   }
 
-
-
   if (stan.status != 'gotowe') {
     wyslij.disabled = true;
     odwroc.disabled = true;
