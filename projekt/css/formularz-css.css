@@ -82,7 +82,7 @@ body{
 
 .button {
     margin-top: 0.5rem;
-    color: var(--black);
+    color: var(--purple);
     text-align: center;
     margin-bottom: 0.5rem;
 }
@@ -112,6 +112,7 @@ body{
     padding: 0.75rem;
     font-size: 0.7rem;
 }
+
 
 input[type="text"],
 input[type="email"],
